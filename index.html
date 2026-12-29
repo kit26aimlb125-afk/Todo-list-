@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartTask - To Do List</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>SmartTask</h1>
+            <p>Organize your tasks efficiently!</p>
+        </header>
+
+        <!-- Task Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+        </section>
+
+        <!-- Add New Task -->
+        <section class="add-task">
+
+            <h2>Add a New Task</h2>
+
+            <div class="input-group">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your task..."
+                >
+
+                <input
+                    type="date"
+                    id="taskDate"
+                >
+
+                <select id="taskPriority">
+                    <option value="High">High Priority</option>
+                    <option value="Medium">Medium Priority</option>
+                    <option value="Low">Low Priority</option>
+                </select>
+
+                <button id="addTaskButton">
+                    Add Task
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- My Tasks -->
+        <section class="my-tasks">
+
+            <h2>My Tasks</h2>
+
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="active">
+                    Active
+                </button>
+
+                <button class="filter-btn" data-filter="completed">
+                    Completed
+                </button>
+
+            </div>
+
+            <p id="remainingTasks">
+                Tasks remaining: 0
+            </p>
+
+            <ul id="taskList"></ul>
+
+            <button id="clearCompleted">
+                Clear Completed
+            </button>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 SmartTask | Stay Organized, Stay Productive!</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
